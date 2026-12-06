@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">UOL_room_booking</string>
+    <string name="open">Open drawer</string>
+    <string name="close">Close drawer</string>
+    <string name="welcome">Welcome back, Maham</string>
+    <string name="rooms">Rooms</string>
+    <string name="new_booking">New Booking</string>
+    <string name="no_upcoming">No upcoming bookings</string>
+</resources>

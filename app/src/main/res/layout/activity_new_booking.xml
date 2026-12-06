@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+    <include layout="@layout/toolbar" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+
+            <EditText android:id="@+id/etName" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Organiser's full name"
+                android:inputType="textPersonName|textCapWords" android:imeOptions="actionNext"
+                android:nextFocusDown="@+id/etSap" />
+            <EditText android:id="@+id/etSap" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Employee / SAP ID"
+                android:inputType="number" android:imeOptions="actionNext"
+                android:nextFocusDown="@+id/etEmail" />
+            <EditText android:id="@+id/etEmail" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="University email"
+                android:inputType="textEmailAddress" android:imeOptions="actionNext"
+                android:nextFocusDown="@+id/etPhone" />
+            <EditText android:id="@+id/etPhone" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Mobile number"
+                android:inputType="phone" android:imeOptions="actionNext"
+                android:nextFocusDown="@+id/spPurpose" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:text="Purpose of booking" />
+            <Spinner android:id="@+id/spPurpose" android:layout_width="match_parent"
+                android:layout_height="48dp" android:nextFocusDown="@+id/rbSeminarHall" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:text="Room type" />
+            <RadioGroup android:id="@+id/rgRoom" android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <RadioButton android:id="@+id/rbSeminarHall" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Seminar Hall"
+                    android:checked="true" />
+                <RadioButton android:id="@+id/rbComputerLab" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Computer Lab" />
+                <RadioButton android:id="@+id/rbMeetingRoom" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Meeting Room" />
+            </RadioGroup>
+
+            <Button android:id="@+id/btnDate" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Pick date"
+                android:onClick="showDatePicker" />
+            <Button android:id="@+id/btnTime" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Pick start time"
+                android:onClick="showTimePicker" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:text="Equipment needed" />
+            <CheckBox android:id="@+id/cbProjector" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Multimedia projector" />
+            <CheckBox android:id="@+id/cbSound" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Sound system" />
+            <CheckBox android:id="@+id/cbVideo" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Video-conferencing kit" />
+            <CheckBox android:id="@+id/cbMarkers" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Whiteboard markers" />
+
+            <EditText android:id="@+id/etAttendees" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Expected attendees (10-200)"
+                android:inputType="number" android:maxLength="3" />
+
+            <Switch android:id="@+id/swRemind" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:text="Remind me one hour before" />
+
+            <EditText android:id="@+id/etNotes" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Notes for the admin office"
+                android:inputType="textMultiLine|textCapSentences" android:minLines="3"
+                android:gravity="top" />
+
+            <Button android:id="@+id/btnBook" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                android:text="Book Room" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="true"
+        android:label="UOL_room_booking"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:theme="@style/AppTheme">
+
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Parents are declared here: this is what the Up button follows -->
+        <activity android:name=".RoomsActivity" android:parentActivityName=".MainActivity" />
+        <activity android:name=".RoomDetailsActivity" android:parentActivityName=".RoomsActivity" />
+        <activity android:name=".MyBookingsActivity" android:parentActivityName=".MainActivity" />
+        <activity android:name=".BookingDetailsActivity" android:parentActivityName=".MyBookingsActivity" />
+        <activity android:name=".NewBookingActivity" android:parentActivityName=".MainActivity" />
+        <activity android:name=".SettingsActivity" android:parentActivityName=".MainActivity" />
+    </application>
+</manifest>
